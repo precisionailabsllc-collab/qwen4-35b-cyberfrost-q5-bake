@@ -1,0 +1,90 @@
+{
+  "label": "frost",
+  "model": "qwen4-35b-q5-frost",
+  "port": 18103,
+  "protocol": "maya-ds4 bench_all/bench_decode port; two warm-ups after fresh load",
+  "reps": 5,
+  "max_tokens": 256,
+  "started_utc": "2026-12-04T18:04:47Z",
+  "decode": {
+    "numbers": {
+      "decode_tps_median": 42.72,
+      "decode_tps_samples": [
+        42.01,
+        42.72,
+        42.72,
+        42.8,
+        42.75
+      ],
+      "prefill_tps_median": 132.37,
+      "completion_tokens_median": 130,
+      "wall_s_median": 3.22
+    },
+    "prose": {
+      "decode_tps_median": 42.71,
+      "decode_tps_samples": [
+        42.16,
+        42.68,
+        42.76,
+        42.71,
+        42.76
+      ],
+      "prefill_tps_median": 128.2,
+      "completion_tokens_median": 256,
+      "wall_s_median": 6.16
+    },
+    "code": {
+      "decode_tps_median": 42.68,
+      "decode_tps_samples": [
+        42.28,
+        42.68,
+        42.7,
+        42.76,
+        42.68
+      ],
+      "prefill_tps_median": 142.59,
+      "completion_tokens_median": 256,
+      "wall_s_median": 6.21
+    }
+  },
+  "prefill": {
+    "tokens_1152": {
+      "wall_s": 2.76,
+      "prompt_tokens": 1003,
+      "cached_tokens": 0,
+      "completion_tokens": 32,
+      "reasoning_tokens": null,
+      "prefill_tps": 499.2091293056165,
+      "decode_tps": 41.40416205321904,
+      "prompt_ms": 2009.178,
+      "predicted_ms": 748.717
+    },
+    "tokens_2048": {
+      "wall_s": 4.3,
+      "prompt_tokens": 1758,
+      "cached_tokens": 13,
+      "completion_tokens": 32,
+      "reasoning_tokens": null,
+      "prefill_tps": 491.8218066179204,
+      "decode_tps": 41.36896580254459,
+      "prompt_ms": 3548.033,
+      "predicted_ms": 749.354
+    },
+    "tokens_4096": {
+      "wall_s": 8.14,
+      "prompt_tokens": 3471,
+      "cached_tokens": 13,
+      "completion_tokens": 32,
+      "reasoning_tokens": null,
+      "prefill_tps": 468.860821417584,
+      "decode_tps": 41.01462237440264,
+      "prompt_ms": 7375.323,
+      "predicted_ms": 755.828
+    }
+  },
+  "summary": {
+    "decode_tps_median_of_prompts": 42.71,
+    "prefill_tps_median_of_prompts": 132.37
+  },
+  "finished_utc": "2026-12-04T18:06:22Z"
+}
